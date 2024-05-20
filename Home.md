@@ -1,21 +1,3 @@
-# VWAP Outlier Detection
-
-Volume Weighted Average Price (VWAP)- A trading benchmark for average price
-
-## Table of Contents
-
-1. [Volume Weighted Average Price (VWAP)](#volume-weighted-average-price-vwap)
-   - [What is VWAP?](#what-is-vwap)
-   - [Calculation of VWAP](#calculation-of-vwap)
-     - [Steps to Calculate VWAP](#steps-to-calculate-vwap)
-     - [Example](#example)
-2. [Interquartile Range (IQR) Method](#interquartile-range-iqr-method)
-   - [Extract Trade Prices](#extract-trade-prices)
-   - [Calculate Q1, Q3, and IQR](#calculate-q1-q3-and-iqr)
-   - [Filter Out Outliers](#filter-out-outliers)
-3. [Applications of VWAP](#applications-of-vwap)
-4. [Limitations of VWAP](#limitations-of-vwap)
-
 ### What is VWAP?
 
 VWAP (Volume Weighted Average Price) is a trading benchmark used by traders and analysts that gives the average price a security has traded at throughout the day, based on both volume and price. VWAP provides a more accurate measure of the average price of a security than a simple average price calculation, as it weights the price by the volume traded at each price level.
